@@ -1,0 +1,1 @@
+# The file /api-gateway/api-gateway/apps/auth/tests/__init__.py is intentionally left blank.

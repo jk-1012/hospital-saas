@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  api_gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: api_gateway:latest
+    container_name: api_gateway
+    ports:
+      - "8000:8000"
+    environment:
+      - DJANGO_SETTINGS_MODULE=api_gateway.settings.production
+      - DATABASE_URL=postgres://user:password@db:5432/dbname
+      - JWT_SECRET_KEY=your_jwt_secret_key
+      - ALLOWED_HOSTS=your_allowed_hosts
+    depends_on:
+      - db
+    networks:
+      - api_network
+
+  db:
+    image: postgres:13
+    container_name: postgres_db
+    environment:
+      - POSTGRES_USER=user
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=dbname
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - api_network
+
+networks:
+  api_network:
+    driver: bridge
+
+volumes:
+  postgres_data:

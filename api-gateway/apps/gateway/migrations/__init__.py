@@ -1,0 +1,1 @@
+# The file /api-gateway/api-gateway/apps/gateway/migrations/__init__.py is intentionally left blank.

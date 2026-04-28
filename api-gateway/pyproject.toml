@@ -1,0 +1,22 @@
+[tool]
+name = "api-gateway"
+version = "0.1.0"
+description = "API Gateway for routing requests to services and validating JWT."
+authors = ["Your Name <your.email@example.com>"]
+license = { file = "LICENSE" }
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependencies]
+django = "^4.0"
+djangorestframework = "^3.12"
+djangorestframework-simplejwt = "^5.0"
+httpx = "^0.19"
+psycopg2 = "^2.9"
+gunicorn = "^20.1"
+nginx = "^1.21"
+
+[tool.poetry.scripts]
+start = "manage:main"

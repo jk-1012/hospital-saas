@@ -1,0 +1,1 @@
+# The file /hospital-saas/hospital-saas/appointment-service/apps/appointments/__init__.py is intentionally left blank.

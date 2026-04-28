@@ -1,0 +1,1 @@
+# The file /hospital-saas/hospital-saas/appointment-service/apps/appointments/validators.py is intentionally left blank.
